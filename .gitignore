@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# FAISS 索引
+vectors/
+*.faiss
+*.pkl
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 数据（示例 PDF 保留）
+data/*.pdf
+!data/sample.pdf
+
+# OS
+.DS_Store
+Thumbs.db
